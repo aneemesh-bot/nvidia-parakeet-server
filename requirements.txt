@@ -1,0 +1,5 @@
+fastapi>=0.100.0
+torch>=2.0.0
+nemo-toolkit[asr]>=1.20.0
+uvicorn>=0.23.0
+python-multipart>=0.0.6
